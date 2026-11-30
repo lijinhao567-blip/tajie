@@ -1,0 +1,62 @@
+/* Layout for the generated artwork. */
+#app{position:relative;isolation:isolate;min-height:100vh;min-height:100dvh}
+#app::before,#app::after{content:"";position:fixed;inset:0;pointer-events:none}
+#app::before{z-index:-2;background-image:var(--scene-image);background-position:center;background-size:cover}
+#app::after{z-index:-1;background:rgba(5,14,14,.35)}
+#app[data-scene="title"]::after{background:rgba(5,14,14,.12)}
+#app[data-scene="map"]::after{background:rgba(5,14,14,.75)}
+#app[data-scene="reward"]::after,#app[data-scene="result"]::after{background:rgba(5,14,14,.75)}
+.topbar{background:rgba(11,25,25,.9)}
+.title-copy{max-width:500px}
+.title-description,.title-note,.title-subtitle,.title-footer{color:var(--ink)}
+.title-subtitle{color:var(--gold)}
+.title-actions .quiet{color:var(--ink);background:rgba(11,25,25,.65)}
+.title-stamp{background:rgba(11,25,25,.7)}
+.message-strip{background:rgba(11,25,25,.84)}
+.arena{min-height:330px;padding:8px 20px 18px;gap:35px;align-items:center}
+.wanderer{width:190px}
+.hero-art{display:block;object-fit:contain;width:100%;height:260px;margin:0 auto 7px;user-select:none}
+.enemy{max-width:280px;min-width:200px}
+.enemy-art{width:210px;height:210px;margin:4px 0}
+.enemy-art img{display:block;width:100%;height:100%;object-fit:contain;user-select:none}
+.enemy:hover:not(:disabled){background:rgba(11,25,25,.25)}
+.enemy.targetable,.enemy.targetable:hover{background:rgba(11,25,25,.68)}
+.intent,.status-tags span{background:rgba(11,25,25,.88)}
+.enemy-health,.enemy strong,.wanderer>strong{color:var(--ink)}
+.battle-journal{width:170px;background:rgba(11,25,25,.78);padding:14px;border-radius:4px}
+.battle-journal p{color:var(--ink)}
+.hand-zone{background:rgba(11,25,25,.75);padding-left:12px;border-radius:4px}
+.hand-toolbar p,.pile-count button{color:var(--ink)}
+.sanctuary{max-width:1250px;padding:40px 5%;justify-content:flex-end}
+.sanctuary-mark{display:none}
+.sanctuary>div:last-child{width:57%;max-width:600px}
+.sanctuary p{color:var(--ink)}
+.choice-button{background:rgba(11,25,25,.85)}
+.choice-button span{color:var(--ink)}
+#app[data-scene="shop"] .center-screen{max-width:none;margin-left:32%;margin-right:4%;padding-left:0;padding-right:0}
+#app[data-scene="shop"] .action-row>button{background:rgba(11,25,25,.85)}
+#app[data-scene="shop"] .action-row>.primary{background:var(--gold)}
+@media(min-height:900px) and (min-width:1000px){.arena{min-height:410px}.hero-art{height:320px}.enemy-art{width:265px;height:265px}.enemy{max-width:330px}}
+@media(max-height:700px) and (min-height:541px) and (orientation:landscape){.arena{min-height:240px}.hero-art{height:180px}.enemy-art{width:155px;height:150px}.enemy{min-width:170px}.wanderer{width:150px}}
+@media(max-width:1000px){.arena{gap:20px}.battle-journal{width:140px;padding:10px}.wanderer{width:125px}.hero-art{height:210px}.enemy-art{width:160px;height:160px}.enemy{min-width:150px}}
+@media(max-height:540px) and (orientation:landscape){
+ .arena{min-height:113px;gap:15px;padding:0 0 3px}
+ .wanderer{width:90px}.hero-art{height:78px;margin-bottom:3px}
+ .enemy{min-width:110px;max-width:160px;padding:2px 10px}.enemy-art{width:90px;height:50px;margin:0}
+ .battle-journal{width:135px;padding:6px 8px}.hand-zone{padding-left:0}
+ .sanctuary{padding:16px 4%}.sanctuary>div:last-child{width:60%}
+ #app[data-scene="shop"] .center-screen{margin-left:26%;margin-right:3%}
+ #app[data-scene="shop"] .card-gallery{gap:12px}
+ #app[data-scene="shop"] .card-gallery .playing-card{width:135px;flex-basis:135px}
+}
+@media(max-height:380px) and (orientation:landscape){.arena{min-height:85px}.hero-art{height:54px}.enemy-art{height:27px}.battle-journal{padding:4px 8px}}
+@media(orientation:portrait){
+ #app::before{background-position:65% center}
+ #app[data-scene="title"]::after{background:rgba(5,14,14,.45)}
+ .title-copy{max-width:100%}.wanderer{width:90px}.hero-art{height:150px}
+ .enemy{min-width:120px}.enemy-art{width:130px;height:125px}
+ .battle-journal{display:none}.hand-zone{padding-left:0}
+ .sanctuary{justify-content:center}.sanctuary>div:last-child{width:100%;background:rgba(11,25,25,.82);padding:20px;border-radius:5px}
+ #app[data-scene="shop"] .center-screen{margin-left:5%;margin-right:5%}
+ #app[data-scene="shop"]::after{background:rgba(5,14,14,.65)}
+}

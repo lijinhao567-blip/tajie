@@ -1,0 +1,128 @@
+[
+  {
+    "id": "hero",
+    "name": "无名行者",
+    "width": 1024,
+    "height": 1536,
+    "alpha": true,
+    "bytes": 2248260,
+    "sha256": "0913b54398d934d5c1e4ab5da63f44d6a09649f86a2345a663c1e4d351c1c3e6"
+  },
+  {
+    "id": "puppet",
+    "name": "训练傀儡",
+    "width": 1086,
+    "height": 1448,
+    "alpha": true,
+    "bytes": 1647221,
+    "sha256": "cdb0e59e506eb3c101ea38af7cf118e27baa78a83a58410216df365d4f52c07d"
+  },
+  {
+    "id": "crow",
+    "name": "影鸦",
+    "width": 1222,
+    "height": 1287,
+    "alpha": true,
+    "bytes": 2037185,
+    "sha256": "85705118a7e635b31985e3751ee20bf3fcf9279805d42217cad8d3a192bc2893"
+  },
+  {
+    "id": "guard",
+    "name": "石卫",
+    "width": 1199,
+    "height": 1312,
+    "alpha": true,
+    "bytes": 2590876,
+    "sha256": "fc525fa16ca422f06d6305f064dfbb50efaa3dceba11bafb6e947872cf52ef06"
+  },
+  {
+    "id": "priest",
+    "name": "祭司",
+    "width": 1024,
+    "height": 1536,
+    "alpha": true,
+    "bytes": 2120073,
+    "sha256": "a91ba64717ce6ce9e8277a228284d91c4470f779b1dd59b05d5607065b960d45"
+  },
+  {
+    "id": "warden",
+    "name": "镇塔者",
+    "width": 1024,
+    "height": 1536,
+    "alpha": true,
+    "bytes": 2799979,
+    "sha256": "69ed7e367e81960069a678b34025406b3c129d8fc57fc52de61e93aeac918efb"
+  },
+  {
+    "id": "shade",
+    "name": "界主残影",
+    "width": 1086,
+    "height": 1448,
+    "alpha": true,
+    "bytes": 2400746,
+    "sha256": "efa50d537c525bd889ffa839e6bc6bdaa6024b0a7214cbc670612565eee55e34"
+  },
+  {
+    "id": "title",
+    "name": "山门残月",
+    "width": 1672,
+    "height": 941,
+    "alpha": false,
+    "bytes": 2283855,
+    "sha256": "b9bfef8e94d30c9e2c69af26772d2576bc479d6d1c2fe716e66903c46fd4256f"
+  },
+  {
+    "id": "battle",
+    "name": "塔内石廊",
+    "width": 1672,
+    "height": 941,
+    "alpha": false,
+    "bytes": 1966776,
+    "sha256": "f87c6a0682f8f589c80decb0fd152d96e1a00a46a911fcea82e0f0ae307a39d7"
+  },
+  {
+    "id": "boss",
+    "name": "界主大殿",
+    "width": 1672,
+    "height": 941,
+    "alpha": false,
+    "bytes": 2472604,
+    "sha256": "0427b45a69eec9f9525ebff2dabf86dac37c83da37f97b65f4e06ff85519662a"
+  },
+  {
+    "id": "rest",
+    "name": "微光营火",
+    "width": 1672,
+    "height": 941,
+    "alpha": false,
+    "bytes": 2107701,
+    "sha256": "3d6c706a03ac2b54e4bd14e1a0137fffcfa6e2eb4f1955d572a1cec9ed616b42"
+  },
+  {
+    "id": "shop",
+    "name": "塔中小市",
+    "width": 1672,
+    "height": 941,
+    "alpha": false,
+    "bytes": 2274659,
+    "sha256": "01fc38e8f5767b229929c0af0b812bdb7f8e3d5c9259934b89153ab046637778"
+  },
+  {
+    "id": "event",
+    "name": "古井回声",
+    "width": 1672,
+    "height": 941,
+    "alpha": false,
+    "bytes": 2314945,
+    "sha256": "30c2ce11c78afb490a5bbceb159590abf6bf962aea0f97930fb3faeb1e3770fc"
+  },
+  {
+    "id": "app-icon",
+    "name": "应用图标",
+    "width": 1254,
+    "height": 1254,
+    "alpha": false,
+    "bytes": 2450370,
+    "sha256": "c5292ba37f6b4ab2c8a3732274fe7c1d7399db3daffd126eaa3707534610ae52"
+  }
+]

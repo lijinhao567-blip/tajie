@@ -1,0 +1,654 @@
+{
+  "date": "2026-11-29",
+  "scope": "Local preparation only; no commit, remote creation or push",
+  "projectRoot": "D:\\Desktop\\Tajie",
+  "branch": "feat/tajie-v1",
+  "hasCommits": false,
+  "remoteCount": 0,
+  "auditedFileCount": 125,
+  "auditedPayloadBytes": 160520223,
+  "maximumFileBytes": 2799979,
+  "hashInventoryExcludes": "docs/github-upload-audit.json (self)",
+  "signatureBackup": {
+    "path": "D:\\Desktop\\Tajie-private-backup\\tajie-dev.keystore",
+    "sha256": "650DFD8912FC1398ABF629CB18668EE1822334A5D26C6EAFD3C5411101BAA07B",
+    "matchesOriginal": true,
+    "uploaded": false
+  },
+  "findings": [
+    "No staged files or commits at initial inspection",
+    "No files >= 100 MiB in candidate payload",
+    "No excluded cache, build output or signing file in candidate payload",
+    "Known token/private-key pattern scan had no matches; not an exhaustive security audit",
+    "Original-machine paths remain in build/browser checks; see docs/recovery.md",
+    "Fresh node --test: 41 passed, 0 failed",
+    "git add --dry-run succeeded: 126 candidate files; no staging performed"
+  ],
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 263,
+      "sha256": "8212AF388E69DFCCEAAC427E3CA8E3CA993D056D9D288E979ACEC17B5B74147C"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 499,
+      "sha256": "97B68AE1345F7F91525A6E35213E19446EE2060D3220B0F1B722BDCF2F1727AB"
+    },
+    {
+      "path": "app/build.gradle",
+      "bytes": 717,
+      "sha256": "ABD51CDBBB159203CDB843646F3059DEA7A71C24222517853E776699F9F97523"
+    },
+    {
+      "path": "app/src/main/AndroidManifest.xml",
+      "bytes": 839,
+      "sha256": "56AE862B469481E880F6BADC0C6C60E34773500F761430683B40CBDCDE530786"
+    },
+    {
+      "path": "app/src/main/assets/game/art.css",
+      "bytes": 4254,
+      "sha256": "5C6FB9EF8BFA0547A229F074C74B7E29035569CF2B6D2411C547849DBCC8A990"
+    },
+    {
+      "path": "app/src/main/assets/game/art/app-icon.png",
+      "bytes": 2450370,
+      "sha256": "C5292BA37F6B4AB2C8A3732274FE7C1D7399DB3DAFFD126EAA3707534610AE52"
+    },
+    {
+      "path": "app/src/main/assets/game/art/backgrounds/battle.png",
+      "bytes": 1966776,
+      "sha256": "F87C6A0682F8F589C80DECB0FD152D96E1A00A46A911FCEA82E0F0AE307A39D7"
+    },
+    {
+      "path": "app/src/main/assets/game/art/backgrounds/boss.png",
+      "bytes": 2472604,
+      "sha256": "0427B45A69EEC9F9525EBFF2DABF86DAC37C83DA37F97B65F4E06FF85519662A"
+    },
+    {
+      "path": "app/src/main/assets/game/art/backgrounds/event.png",
+      "bytes": 2314945,
+      "sha256": "30C2CE11C78AFB490A5BBCEB159590ABF6BF962AEA0F97930FB3FAEB1E3770FC"
+    },
+    {
+      "path": "app/src/main/assets/game/art/backgrounds/rest.png",
+      "bytes": 2107701,
+      "sha256": "3D6C706A03AC2B54E4BD14E1A0137FFFCFA6E2EB4F1955D572A1CEC9ED616B42"
+    },
+    {
+      "path": "app/src/main/assets/game/art/backgrounds/shop.png",
+      "bytes": 2274659,
+      "sha256": "01FC38E8F5767B229929C0AF0B812BDB7F8E3D5C9259934B89153AB046637778"
+    },
+    {
+      "path": "app/src/main/assets/game/art/backgrounds/title.png",
+      "bytes": 2283855,
+      "sha256": "B9BFEF8E94D30C9E2C69AF26772D2576BC479D6D1C2FE716E66903C46FD4256F"
+    },
+    {
+      "path": "app/src/main/assets/game/art/cards/antidote.webp",
+      "bytes": 1559194,
+      "sha256": "CBB4D2957DBE557C384190907433B4A7F232EDE2D58A7192B2A66DFB87DD2099"
+    },
+    {
+      "path": "app/src/main/assets/game/art/cards/bash.webp",
+      "bytes": 1810330,
+      "sha256": "810F54562FB4D716FB9069082EFC0E4F9009ED8DD1C6EDFD13830D21AA95BC40"
+    },
+    {
+      "path": "app/src/main/assets/game/art/cards/cleave.webp",
+      "bytes": 1713930,
+      "sha256": "CD68F3BC43C5C06E24EE272491652AC829A133978EEBEC3312B7A0223484BEE5"
+    },
+    {
+      "path": "app/src/main/assets/game/art/cards/crown.webp",
+      "bytes": 1739686,
+      "sha256": "AFEE4C088CFD9CE5BEA22417582F56664B96FA25AC6B11633BC291E8B3CAE5B8"
+    },
+    {
+      "path": "app/src/main/assets/game/art/cards/crush.webp",
+      "bytes": 1664954,
+      "sha256": "538C8E84A485A109F61A74F4B0D292C4E937EC86FDF560303EF1697EBE160B8F"
+    },
+    {
+      "path": "app/src/main/assets/game/art/cards/defend.webp",
+      "bytes": 1736228,
+      "sha256": "8570D34594C2A97F4C7345F6A51F7343161E7B841CBDA4E08F720D542E294164"
+    },
+    {
+      "path": "app/src/main/assets/game/art/cards/envenom.webp",
+      "bytes": 1726392,
+      "sha256": "02DEC9398BB4DD0B36294AEA537B0F22568DD70BBE562797D1DDA451D6784279"
+    },
+    {
+      "path": "app/src/main/assets/game/art/cards/focus.webp",
+      "bytes": 1718996,
+      "sha256": "7A86CC794C9BE283BD3631EA95AF9EC872CFB48F640F215C0E3A6B030633B034"
+    },
+    {
+      "path": "app/src/main/assets/game/art/cards/fortify.webp",
+      "bytes": 1839408,
+      "sha256": "BC7F52E608362DB0EEEC0651BD38A2375D524DBE398E9C84C9E2BAF256E525A0"
+    },
+    {
+      "path": "app/src/main/assets/game/art/cards/guardbreak.webp",
+      "bytes": 1747944,
+      "sha256": "58E1E687A634EEF5BB4E81AD60CFC68A387C54E7B7234C0CC0DC78A8A9F3D868"
+    },
+    {
+      "path": "app/src/main/assets/game/art/cards/ironwall.webp",
+      "bytes": 1832234,
+      "sha256": "0B73834DB1EA5855BD39127E95EAC2E146076FDF33A39CE54FD2C1C6C2DB3A53"
+    },
+    {
+      "path": "app/src/main/assets/game/art/cards/meditate.webp",
+      "bytes": 1631422,
+      "sha256": "DADFA1DF1A0B737F403E963FF806FAA895DC05F5ECFD2758BE7F217BC7F54891"
+    },
+    {
+      "path": "app/src/main/assets/game/art/cards/phoenix.webp",
+      "bytes": 1690500,
+      "sha256": "B96E28303C8F7B44A19E02A399B197ECE2359E68C8B5D2F5B476BAE709FCD6CE"
+    },
+    {
+      "path": "app/src/main/assets/game/art/cards/piercing.webp",
+      "bytes": 1555284,
+      "sha256": "BB11266505F20066478741EC9C555EDCA16D018462B92A74DC1C3821FF8CE4DC"
+    },
+    {
+      "path": "app/src/main/assets/game/art/cards/poisonblade.webp",
+      "bytes": 1602018,
+      "sha256": "7FD601BE1F9C8086BE8DCCD02811BC75010543BE250B6C0EC08074E2F1B0EA58"
+    },
+    {
+      "path": "app/src/main/assets/game/art/cards/preparation.webp",
+      "bytes": 1617120,
+      "sha256": "18201EDC0D8AEF0EBE7B1E4F8B78917CB43E1702867216E3C5AB4EDE3953FA53"
+    },
+    {
+      "path": "app/src/main/assets/game/art/cards/quickdraw.webp",
+      "bytes": 1602508,
+      "sha256": "808392244F20550F84E11E75EE7E73CD4BFF5868B7025A28F08436DD6EE52889"
+    },
+    {
+      "path": "app/src/main/assets/game/art/cards/ricochet.webp",
+      "bytes": 1675628,
+      "sha256": "190275A50FA32D8B65AB17B23AB6A55C8F6F96724C92BD02B2412E58EEEBB3FF"
+    },
+    {
+      "path": "app/src/main/assets/game/art/cards/siphon.webp",
+      "bytes": 1614510,
+      "sha256": "4DB80BABC38B724BA144445CC5D7E4D8C0E0D72D12782760753AC60EBAE975CE"
+    },
+    {
+      "path": "app/src/main/assets/game/art/cards/storm.webp",
+      "bytes": 1638590,
+      "sha256": "D033C7E8D5658F51769B638B4461F900A2BBC1D64D8119A6DBDEFF45D44C789B"
+    },
+    {
+      "path": "app/src/main/assets/game/art/cards/strike.webp",
+      "bytes": 1639470,
+      "sha256": "1BA80C755A9A89A6D0555089B5AC60E9897EC16A019C98B4F30022D82D8C57F5"
+    },
+    {
+      "path": "app/src/main/assets/game/art/cards/twinstrike.webp",
+      "bytes": 1768720,
+      "sha256": "1C2CD69458B16207B7EF00CCED819A1B1420ECF2C05AC64F0B94EE10865F809F"
+    },
+    {
+      "path": "app/src/main/assets/game/art/cards/voidblade.webp",
+      "bytes": 1700206,
+      "sha256": "A3392DE198CE2F5246097DFE11F0DD0840D36C90BE3DB67A54FE1A020E00E773"
+    },
+    {
+      "path": "app/src/main/assets/game/art/characters/crow.png",
+      "bytes": 2037185,
+      "sha256": "85705118A7E635B31985E3751EE20BF3FCF9279805D42217CAD8D3A192BC2893"
+    },
+    {
+      "path": "app/src/main/assets/game/art/characters/guard.png",
+      "bytes": 2590876,
+      "sha256": "FC525FA16CA422F06D6305F064DFBB50EFAA3DCEBA11BAFB6E947872CF52EF06"
+    },
+    {
+      "path": "app/src/main/assets/game/art/characters/hero.png",
+      "bytes": 2248260,
+      "sha256": "0913B54398D934D5C1E4AB5DA63F44D6A09649F86A2345A663C1E4D351C1C3E6"
+    },
+    {
+      "path": "app/src/main/assets/game/art/characters/priest.png",
+      "bytes": 2120073,
+      "sha256": "A91BA64717CE6CE9E8277A228284D91C4470F779B1DD59B05D5607065B960D45"
+    },
+    {
+      "path": "app/src/main/assets/game/art/characters/puppet.png",
+      "bytes": 1647221,
+      "sha256": "CDB0E59E506EB3C101EA38AF7CF118E27BAA78A83A58410216DF365D4F52C07D"
+    },
+    {
+      "path": "app/src/main/assets/game/art/characters/shade.png",
+      "bytes": 2400746,
+      "sha256": "EFA50D537C525BD889FFA839E6BC6BDAA6024B0A7214CBC670612565EEE55E34"
+    },
+    {
+      "path": "app/src/main/assets/game/art/characters/warden.png",
+      "bytes": 2799979,
+      "sha256": "69ED7E367E81960069A678B34025406B3C129D8FC57FC52DE61E93AEAC918EFB"
+    },
+    {
+      "path": "app/src/main/assets/game/audio.js",
+      "bytes": 9068,
+      "sha256": "46F51F4E260DBA490CA32C93F2CAD57C1A633959EB1B35F7155557B1FD61E990"
+    },
+    {
+      "path": "app/src/main/assets/game/engine.js",
+      "bytes": 28437,
+      "sha256": "BBBFB7CF59744BB0029019E24220745E4BAF241169EF9C30E88761071DE10F05"
+    },
+    {
+      "path": "app/src/main/assets/game/feedback.css",
+      "bytes": 3148,
+      "sha256": "C6584077F5CE127DCCE45B5997EEECB9F35F350F60ECC57D63077F4A7A71F2BE"
+    },
+    {
+      "path": "app/src/main/assets/game/icon.svg",
+      "bytes": 221,
+      "sha256": "E79B8FDC36DEC53F160C29FD6ED193FFD58F88D729CB123D5F1FEA62CFFEE541"
+    },
+    {
+      "path": "app/src/main/assets/game/index.html",
+      "bytes": 862,
+      "sha256": "4D6CD9C69F38EACA9373C9730D4BE542FC779F58FA5CB4F9AD64E70B67EE227B"
+    },
+    {
+      "path": "app/src/main/assets/game/style.css",
+      "bytes": 18727,
+      "sha256": "58F96D926FB9D67F9720FF702F7548132F5BFDA793DBF027BDC373D1AF8F8C23"
+    },
+    {
+      "path": "app/src/main/assets/game/ui.js",
+      "bytes": 28382,
+      "sha256": "F538DA7CDA06A75227ABF8D60D15726999B8A98EBC86C2C3569CF6A76DF9C0F0"
+    },
+    {
+      "path": "app/src/main/assets/game/upgrade.css",
+      "bytes": 5045,
+      "sha256": "C1DF21C02B73EF3A63EC758CA53B33A669EEDA4CC2980718F4D5DF6CD626842F"
+    },
+    {
+      "path": "app/src/main/java/com/tajie/game/MainActivity.java",
+      "bytes": 2608,
+      "sha256": "E7F61D2E678DDA15D2805357567F1D4796B45241C62903CBFFE39C6CB10B038A"
+    },
+    {
+      "path": "app/src/main/res/drawable/ic_launcher.xml",
+      "bytes": 489,
+      "sha256": "CF648B63B3BE95F7831AEBA0627C2C3A3C04A37B9FD7F04D9805CC0996A91200"
+    },
+    {
+      "path": "art-source/cards-v1/antidote.png",
+      "bytes": 2299367,
+      "sha256": "C62B84C766D0328735003C5F3B4D2E1BD7AA37180E712C65F2D54BE7B6D57253"
+    },
+    {
+      "path": "art-source/cards-v1/bash.png",
+      "bytes": 2661011,
+      "sha256": "2858290CADDBA358EB5E0E69B86CCF47CEB108F73950A1BC4345D19385CEF19E"
+    },
+    {
+      "path": "art-source/cards-v1/cleave.png",
+      "bytes": 2558543,
+      "sha256": "DFDDA1A6FC427DB42B0D8C018DFCA949123CD370A940D3CCA3D504003987030A"
+    },
+    {
+      "path": "art-source/cards-v1/crown.png",
+      "bytes": 2519868,
+      "sha256": "8B911D2DF2449264596B3C55C15FA61F7187F530882DB0D8AE25E667847AA829"
+    },
+    {
+      "path": "art-source/cards-v1/crush.png",
+      "bytes": 2520254,
+      "sha256": "7D99FFACB8D7DB762645DDC92DF9A68CD1E1B27B78DD6957A01D62C999C7DBBC"
+    },
+    {
+      "path": "art-source/cards-v1/defend.png",
+      "bytes": 2615317,
+      "sha256": "1AAB8035CE601ADDFF6907553F5BB1610B0B99E239535EF1AF9CB94A84DBEFE2"
+    },
+    {
+      "path": "art-source/cards-v1/envenom.png",
+      "bytes": 2626508,
+      "sha256": "FE918AF1372EF8C2ACBBB42E68EBB48653D5886EB0A685EC9C7E58D7169D7AEA"
+    },
+    {
+      "path": "art-source/cards-v1/focus.png",
+      "bytes": 2499958,
+      "sha256": "1116460655C2CCE8ED3BD856EF33F22416763BFA1CB03E0DBE0BA9AD6C44EF90"
+    },
+    {
+      "path": "art-source/cards-v1/fortify.png",
+      "bytes": 2794423,
+      "sha256": "F273C6A1E36B456CB81409DBFD2FB79AA575A3BEE67AE6F1D2D44CB6E5E083AF"
+    },
+    {
+      "path": "art-source/cards-v1/guardbreak.png",
+      "bytes": 2579739,
+      "sha256": "3BA9FC6FD20E90D4F947E8C0250FAA3B24E7D9227DF1749F21596DE772D7ED02"
+    },
+    {
+      "path": "art-source/cards-v1/ironwall.png",
+      "bytes": 2776289,
+      "sha256": "6A16C2E1C26EE4318D0099D9D290A2332E97CB28DBCE0F6AFBE035A07D467575"
+    },
+    {
+      "path": "art-source/cards-v1/meditate.png",
+      "bytes": 2425341,
+      "sha256": "6EB437FF13A43D628E58F6A96ED5C8DACEA088A0F62A294F9A61BBCEFC097BA4"
+    },
+    {
+      "path": "art-source/cards-v1/phoenix.png",
+      "bytes": 2469201,
+      "sha256": "0D11DE2FFEE33DD4275FD4CB0BB8E6B5D9859DD6881446312C655B54BD46978C"
+    },
+    {
+      "path": "art-source/cards-v1/piercing.png",
+      "bytes": 2308793,
+      "sha256": "C16C12E1E0E3E44A4D854635FDD56982585233974CC0A93CDC3B9195C1493FE2"
+    },
+    {
+      "path": "art-source/cards-v1/poisonblade.png",
+      "bytes": 2320407,
+      "sha256": "348329180DE58D07302B65CC843668234DBD4F1451BDDF2DAE2D37248E083BB4"
+    },
+    {
+      "path": "art-source/cards-v1/preparation.png",
+      "bytes": 2412516,
+      "sha256": "B8DB88DA0F907D0A722E7F085138A70CAD8B9C7FCD41589F8E664ADC1105568C"
+    },
+    {
+      "path": "art-source/cards-v1/quickdraw.png",
+      "bytes": 2429834,
+      "sha256": "BE2442F15A73DC512570B9E5E79041D9A1C403B9576E5D27F4243ADA9B0312A8"
+    },
+    {
+      "path": "art-source/cards-v1/ricochet.png",
+      "bytes": 2517833,
+      "sha256": "9883846386405FC82B0F920E08C90BEE5A7B1F731451BC291875EBE6A684FEBB"
+    },
+    {
+      "path": "art-source/cards-v1/siphon.png",
+      "bytes": 2400548,
+      "sha256": "B991C6318D62E9C015AA3011F95F2915C97E49F6818877C37425F2BA6C279F83"
+    },
+    {
+      "path": "art-source/cards-v1/storm.png",
+      "bytes": 2518134,
+      "sha256": "01CCD6C1116F7B298BC7EC4A01F6C22F4BCFCD71D7BF3B170BAA52428F875C99"
+    },
+    {
+      "path": "art-source/cards-v1/strike.png",
+      "bytes": 2465594,
+      "sha256": "EF0CBD82DA69ED0AD33AB13233744177684C65392491EFE8EBF84DBD178A103C"
+    },
+    {
+      "path": "art-source/cards-v1/twinstrike.png",
+      "bytes": 2706731,
+      "sha256": "2498F031D2785A36977DCCCF703D057C3911C57CE07D87D10B5B0559E151181A"
+    },
+    {
+      "path": "art-source/cards-v1/voidblade.png",
+      "bytes": 2515828,
+      "sha256": "C8276F72C5CF76C0213D692F85AA31E4A106ED7FB736BD7C1FA946978ACFCD9F"
+    },
+    {
+      "path": "art-source/v1/素材预览.html",
+      "bytes": 6451,
+      "sha256": "A2A4E88D442D9B3BF1AA1B32F9A9CEA9FDDF7C357E96DCC9F7E1B1BF2410F547"
+    },
+    {
+      "path": "art-source/v1/app-icon.png",
+      "bytes": 2450370,
+      "sha256": "C5292BA37F6B4AB2C8A3732274FE7C1D7399DB3DAFFD126EAA3707534610AE52"
+    },
+    {
+      "path": "art-source/v1/battle.png",
+      "bytes": 1966776,
+      "sha256": "F87C6A0682F8F589C80DECB0FD152D96E1A00A46A911FCEA82E0F0AE307A39D7"
+    },
+    {
+      "path": "art-source/v1/boss.png",
+      "bytes": 2472604,
+      "sha256": "0427B45A69EEC9F9525EBFF2DABF86DAC37C83DA37F97B65F4E06FF85519662A"
+    },
+    {
+      "path": "art-source/v1/crow.png",
+      "bytes": 2037185,
+      "sha256": "85705118A7E635B31985E3751EE20BF3FCF9279805D42217CAD8D3A192BC2893"
+    },
+    {
+      "path": "art-source/v1/event.png",
+      "bytes": 2314945,
+      "sha256": "30C2CE11C78AFB490A5BBCEB159590ABF6BF962AEA0F97930FB3FAEB1E3770FC"
+    },
+    {
+      "path": "art-source/v1/guard.png",
+      "bytes": 2590876,
+      "sha256": "FC525FA16CA422F06D6305F064DFBB50EFAA3DCEBA11BAFB6E947872CF52EF06"
+    },
+    {
+      "path": "art-source/v1/hero.png",
+      "bytes": 2248260,
+      "sha256": "0913B54398D934D5C1E4AB5DA63F44D6A09649F86A2345A663C1E4D351C1C3E6"
+    },
+    {
+      "path": "art-source/v1/manifest.json",
+      "bytes": 28150,
+      "sha256": "D4C96A3172231796FC0E7BA918F319113B63B520A783582E8B1F6CD494B01FCF"
+    },
+    {
+      "path": "art-source/v1/priest.png",
+      "bytes": 2120073,
+      "sha256": "A91BA64717CE6CE9E8277A228284D91C4470F779B1DD59B05D5607065B960D45"
+    },
+    {
+      "path": "art-source/v1/puppet.png",
+      "bytes": 1647221,
+      "sha256": "CDB0E59E506EB3C101EA38AF7CF118E27BAA78A83A58410216DF365D4F52C07D"
+    },
+    {
+      "path": "art-source/v1/rest.png",
+      "bytes": 2107701,
+      "sha256": "3D6C706A03AC2B54E4BD14E1A0137FFFCFA6E2EB4F1955D572A1CEC9ED616B42"
+    },
+    {
+      "path": "art-source/v1/shade.png",
+      "bytes": 2400746,
+      "sha256": "EFA50D537C525BD889FFA839E6BC6BDAA6024B0A7214CBC670612565EEE55E34"
+    },
+    {
+      "path": "art-source/v1/shop.png",
+      "bytes": 2274659,
+      "sha256": "01FC38E8F5767B229929C0AF0B812BDB7F8E3D5C9259934B89153AB046637778"
+    },
+    {
+      "path": "art-source/v1/title.png",
+      "bytes": 2283855,
+      "sha256": "B9BFEF8E94D30C9E2C69AF26772D2576BC479D6D1C2FE716E66903C46FD4256F"
+    },
+    {
+      "path": "art-source/v1/validation.json",
+      "bytes": 3149,
+      "sha256": "8A1E482F15C3CC842B86F9A732870E53159A28F4815CD6056A153AC20ACFFF34"
+    },
+    {
+      "path": "art-source/v1/warden.png",
+      "bytes": 2799979,
+      "sha256": "69ED7E367E81960069A678B34025406B3C129D8FC57FC52DE61E93AEAC918EFB"
+    },
+    {
+      "path": "build.gradle",
+      "bytes": 134,
+      "sha256": "B8D2EAA40C26CEE4457942144F7CE18ECBBEAAD9CF3A1510EBBF5734ADFF38AE"
+    },
+    {
+      "path": "DESIGN.md",
+      "bytes": 910,
+      "sha256": "2B930B37B2E678657EA9037BDD0EC3CF826675C9702A651F6523664F649AD2B5"
+    },
+    {
+      "path": "docs/art-production-v1.json",
+      "bytes": 25577,
+      "sha256": "7263884B0175F96950AA25C9766ECECC351ED1122B6C9DBE8457C02064945A22"
+    },
+    {
+      "path": "docs/art-prompts.md",
+      "bytes": 5266,
+      "sha256": "CFD8E0566E5AAD17B08E6DE5CBD0B357C027CC0F6D6E46AABFF02D5CD56B94AE"
+    },
+    {
+      "path": "docs/browser-art-integration.md",
+      "bytes": 1495,
+      "sha256": "549EB31D4815E13055F2C0AF33BE0D6ADB4A3C0BCE3B44DFBC9B2F2D6ED89FEC"
+    },
+    {
+      "path": "docs/card-art-production.json",
+      "bytes": 44618,
+      "sha256": "3EF40290B6DA36664345DDD131C5537FCA8DC54D4D8C285714DE8C93A38D39E1"
+    },
+    {
+      "path": "docs/combat-feedback.md",
+      "bytes": 1834,
+      "sha256": "D3BDDECE4EC0182202012011C3A8251BD16CA6CF59A192F8E0F90676D3A54C29"
+    },
+    {
+      "path": "docs/github-upload.md",
+      "bytes": 8258,
+      "sha256": "F527C873209A079FC6ED19CFE84AA84CC3A47AC27EC2DBE62A1D24002A884123"
+    },
+    {
+      "path": "docs/original-plan.md",
+      "bytes": 8351,
+      "sha256": "19D024050DAA54440347490FFA896EE7F4AB74B5211E5D06A15C05A7968BA6A9"
+    },
+    {
+      "path": "docs/progress.md",
+      "bytes": 860,
+      "sha256": "DD01A3D826BD8AA6B80FAD0033252C3FA6235EA8B85F3B3226E4CA6029997FE6"
+    },
+    {
+      "path": "docs/recovery.md",
+      "bytes": 4661,
+      "sha256": "5F1A05F21C3645461E5F309710599134390457DF39D3253766F525A006B274D8"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-11-03-audio-actions-progression-cards.md",
+      "bytes": 1708,
+      "sha256": "0A13AF7A80922E4AAF5FDFA86EA187C0F279723F22EAFBCFE715C6FD49740B5E"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-11-03-combat-feedback.md",
+      "bytes": 1990,
+      "sha256": "F27EA38006DCFCA188C0C29C193B87257B0B010E6D172CC8B1A76B767058C6D8"
+    },
+    {
+      "path": "docs/v0.2.0.md",
+      "bytes": 2359,
+      "sha256": "6997CA7189ECC8144592A647F776BE21981B671F46A31105B2956D0E267FE15C"
+    },
+    {
+      "path": "docs/verification.md",
+      "bytes": 2038,
+      "sha256": "906C492F04290431AB2A7D2F4991B0707FBFEA6B3F36B23C278DA234566D2157"
+    },
+    {
+      "path": "gradle.properties",
+      "bytes": 136,
+      "sha256": "2694186CE14864E869101C91849C904B05E6165B7470CD09D7A32B05CE49FCAB"
+    },
+    {
+      "path": "package.json",
+      "bytes": 167,
+      "sha256": "D10EDDBAB1AA72A3C4913D75DFE26F2C1B057552538780A7F76D9BE2571DCC63"
+    },
+    {
+      "path": "PRODUCT.md",
+      "bytes": 728,
+      "sha256": "E9B456A84C6EA4262BB85D5CC6B50A976C51281D63EE4503EF8428C7D6A38C03"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3289,
+      "sha256": "BAD746D1B6554BCA8818343765BE824707F28844E67FC1DEAEC7CD82E97489B6"
+    },
+    {
+      "path": "settings.gradle",
+      "bytes": 267,
+      "sha256": "8F7021A3AB9237C35A3DFB87EFD1FD82695101E0DE082171FAF3A891731B2676"
+    },
+    {
+      "path": "tests/engine.test.cjs",
+      "bytes": 14403,
+      "sha256": "502706A633F133C1F487403ABB2B67F22ECF690331D22CDBA685F6DE60727E1D"
+    },
+    {
+      "path": "tests/feedback.test.cjs",
+      "bytes": 10423,
+      "sha256": "F87E3E289AB56CEE3E8C1A90CAFD28F4F8F98343C35F6F613C5D277A52CC9B42"
+    },
+    {
+      "path": "tests/progression.test.cjs",
+      "bytes": 11453,
+      "sha256": "A7D13C82573BE0374FDDC391A2C899456E7303CE7EAFF892D3B5C24AB2E9A673"
+    },
+    {
+      "path": "tools/build.ps1",
+      "bytes": 2263,
+      "sha256": "593B97FD365C5F6C1DD4572E78E612A40EBDAE261DDD7E89304262E3D86243A2"
+    },
+    {
+      "path": "tools/check-art.cjs",
+      "bytes": 3030,
+      "sha256": "5AC262D1A49279F3C279F8F1280B647606F12176026C98B76E3C0B47608F4395"
+    },
+    {
+      "path": "tools/check-audio.cjs",
+      "bytes": 2342,
+      "sha256": "DD3F3CB79573768F10803F15664D7E6D406B66D9B1BE08D1B612B66FC631B242"
+    },
+    {
+      "path": "tools/check-feedback.cjs",
+      "bytes": 5454,
+      "sha256": "CE58D7A3594FB3658BDE12C92679EBB661A916B38776A0E5DC23167365869C44"
+    },
+    {
+      "path": "tools/check-file.cjs",
+      "bytes": 1487,
+      "sha256": "4A1713FB39269BEA871B28D5A544E362A083D0FADDAA0E736AC0C75DFD7FF274"
+    },
+    {
+      "path": "tools/check-flows.cjs",
+      "bytes": 3953,
+      "sha256": "419BBDA7E45B36491842C8B63BE4B6BBB4A7DC8E8D47D5F2BA27D0097CECEE9E"
+    },
+    {
+      "path": "tools/check-next-version.cjs",
+      "bytes": 4385,
+      "sha256": "45EC1AAEED3EF876F2A43CEA938398AD94B9B2A10A92A014DA8E3485C55E3403"
+    },
+    {
+      "path": "tools/check-ui.cjs",
+      "bytes": 4199,
+      "sha256": "5F4170A060492EA2A0F9F2A4BCC31A2CB703045C651B0F1D35D84E2D3DF59153"
+    },
+    {
+      "path": "tools/package.cjs",
+      "bytes": 2115,
+      "sha256": "725E54CBB4056FF50E4ED12D1AEF285F27702848E77DA614A5ACB78A157DC6E5"
+    },
+    {
+      "path": "tools/preview.cjs",
+      "bytes": 952,
+      "sha256": "284B565089FB32926C5EA83E4F27591E354914D1B56249F9766B49B490964F03"
+    }
+  ]
+}

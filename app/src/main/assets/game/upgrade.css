@@ -1,0 +1,71 @@
+.playing-card{--card-accent:var(--gold);min-height:245px;border-color:var(--card-accent);padding:10px 11px;background:#101e1e}
+.playing-card.attack{--card-accent:#b98a78}.playing-card.defense{--card-accent:#86aabb}.playing-card.skill{--card-accent:#9daf8a}.playing-card.power{--card-accent:#d1ae70}
+.playing-card .card-top>span:last-child{color:var(--card-accent)}
+.playing-card .card-name{font-size:18px;line-height:1.3;margin-top:7px}
+.card-art{display:block;overflow:hidden;height:82px;flex-shrink:0;margin:9px -2px 9px;background:#142323;border-radius:2px}
+.card-art img{display:block;width:100%;height:100%;object-fit:cover}
+.card-description{font-size:11px;line-height:1.6}
+.playing-card.selected{padding:9px 10px}
+.card-gallery .playing-card{min-height:300px}.card-gallery .card-art{height:112px}
+.collection-grid .playing-card{min-height:250px}.collection-grid .card-art{height:82px}
+.hand-cards{min-height:260px}
+.enemy-unit{display:flex;flex-direction:column;align-items:center}
+.move-button{padding:0;border:0;min-height:42px;display:flex;flex-direction:column;align-items:center;gap:3px}
+.move-button .intent{border-color:var(--gold)}
+.move-button small{color:var(--muted);font-size:10px}
+.move-button:hover:not(:disabled){background:transparent}
+.enemy-unit .enemy{padding-top:2px}
+.enemy-unit .enemy-art{height:190px}
+.enemy-unit .target-hint{top:0;z-index:1}
+.enemy-panel{max-width:650px}
+.current-move{background:var(--deep);padding:18px 20px;border:1px solid var(--gold);margin-bottom:22px}
+.current-move>span{color:var(--gold);font-size:12px}
+.current-move h3{font-size:21px;margin:8px 0}
+.current-move p{font-size:14px;line-height:1.85;margin-bottom:0;color:var(--ink)}
+.damage-preview{display:flex;gap:15px;flex-wrap:wrap;margin-top:16px;font-size:12px;color:var(--muted)}
+.damage-preview b{color:var(--red)}
+.move-list>div{padding:12px 0;border-bottom:1px solid var(--line)}
+.move-list strong{color:var(--gold);font-weight:500}.move-list small{color:var(--muted)}
+.move-list p{font-size:12px;line-height:1.8;margin:5px 0 0}
+.move-note,.growth-note,.audio-note{font-size:11px;line-height:1.7;color:var(--muted);margin-top:18px}
+.audio-panel{min-width:330px;max-width:530px}
+.audio-panel>p{font-size:13px;line-height:1.8}
+.audio-panel label{display:block;margin:23px 0;font-size:14px}
+.audio-panel output{float:right;color:var(--gold);font-variant-numeric:tabular-nums}
+.audio-panel input{display:block;accent-color:var(--gold);width:100%;min-height:44px;margin-top:8px}
+.growth-panel{min-width:360px;max-width:650px}
+.dust-balance{color:var(--gold);font-size:15px;margin:5px 0 14px}.dust-balance b{font-size:25px;margin-left:10px}
+.growth-panel>p{font-size:12px}
+.talent-row{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:18px 0;border-top:1px solid var(--line)}
+.talent-row strong{font:20px SimSun,serif;color:var(--gold)}.talent-row small{font:12px sans-serif;color:var(--muted);margin-left:9px}
+.talent-row p{font-size:12px;margin:8px 0 0;max-width:370px}
+.talent-row button{font-size:12px;white-space:nowrap}
+.dust-reward{padding:10px;color:var(--gold);font-size:14px;margin-top:15px}
+@media(min-height:900px) and (min-width:1000px){.enemy-unit .enemy-art{height:245px}}
+@media(max-height:800px) and (min-height:541px) and (orientation:landscape){.arena{min-height:290px}.hero-art{height:220px}.enemy-unit .enemy-art{height:175px}}
+@media(max-width:1000px){.enemy-unit .enemy-art{height:140px}.hand-cards{min-height:250px}}
+@media(max-height:540px) and (orientation:landscape){
+ .playing-card{min-height:147px;padding:6px 8px}.playing-card.selected{padding:5px 7px}
+ .playing-card .card-name{font-size:14px;margin-top:3px}
+ .card-art{height:34px;margin:4px 0}
+ .card-description{font-size:10px;line-height:1.35}
+ .card-foot{margin-top:4px;font-size:9px}
+ .hand-cards{min-height:154px}
+ .move-button{min-height:21px;gap:0}.move-button small{display:none}.move-button .intent{font-size:10px;padding:2px 8px}
+ .enemy-unit .enemy-art{height:45px;margin:0}
+ .enemy-unit .enemy{padding:0 10px 2px}
+ .enemy-unit .target-hint{top:0;font-size:9px}
+ .card-gallery .playing-card{min-height:220px;padding:8px 10px}
+ .card-gallery .card-art{height:62px;margin:6px 0}
+ .collection-grid .playing-card{min-height:195px}.collection-grid .card-art{height:55px}
+ .current-move{padding:10px 14px;margin-bottom:15px}.current-move h3{font-size:18px}.current-move p{font-size:12px}
+ .damage-preview{margin-top:10px;font-size:11px}.move-list>div{padding:7px 0}
+ .talent-row{padding:12px 0}.talent-row strong{font-size:18px}.talent-row p{margin-top:5px;font-size:11px}
+}
+@media(max-height:380px) and (orientation:landscape){.enemy-unit .enemy-art{height:22px}.hand-cards .playing-card{min-height:139px}.hand-cards{min-height:146px}.card-art{height:29px}}
+@media(orientation:portrait){
+ .audio-panel,.growth-panel{min-width:0;width:100%}
+ .talent-row{gap:12px}.talent-row button{padding:8px}
+ .card-gallery .playing-card{min-height:270px}.card-gallery .card-art{height:85px}
+ .enemy-unit .enemy-art{height:110px}
+}

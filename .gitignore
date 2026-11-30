@@ -1,0 +1,37 @@
+# Reproducible build output, caches and local tools (keep these on D:).
+.gradle/
+**/build/
+/work/
+/outputs/
+node_modules/
+.firecrawl/
+
+# Machine-specific Android and editor settings.
+/local.properties
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Credentials and signing material must be backed up separately.
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+key.properties
+keystore.properties
+signing.properties
+
+# Generated packages and diagnostics.
+*.apk
+*.aab
+*.ap_
+*.log
+*.tmp
+*.hprof
+

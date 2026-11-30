@@ -1,0 +1,27 @@
+apply plugin: 'com.android.application'
+android {
+    namespace 'com.tajie.game'
+    compileSdk 36
+    buildToolsVersion '36.0.0'
+    defaultConfig {
+        applicationId 'com.tajie.game'
+        minSdk 26
+        targetSdk 36
+        versionCode 2
+        versionName '0.2.0'
+    }
+    signingConfigs {
+        development {
+            storeFile file('../work/tajie-dev.keystore')
+            storePassword 'tajie-dev-only'
+            keyAlias 'tajie'
+            keyPassword 'tajie-dev-only'
+        }
+    }
+    buildTypes { debug { signingConfig signingConfigs.development } }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
